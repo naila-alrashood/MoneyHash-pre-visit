@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- UPDATED TITLE HERE -->
+    <title>MoneyHash Pre-Visit report</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font import for better look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f7f9;
+        }
+        .metric-card {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+            transition: transform 0.2s;
+        }
+        .metric-card:hover {
+            transform: translateY(-2px);
+        }
+        .progress-bar {
+            height: 8px;
+            border-radius: 9999px;
+            background-color: #e5e7eb;
+        }
+        /* Custom list style for the Summary section */
+        .summary-list li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .summary-list li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: #4f46e5;
+            font-weight: bold;
+            font-size: 1.25rem;
+            line-height: 1.5rem;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-7xl mx-auto bg-white rounded-xl shadow-2xl p-6 md:p-10">
+
+        <!-- Header -->
+        <header class="mb-8 border-b pb-4">
+            <!-- UPDATED H1 TEXT HERE -->
+            <h1 class="text-4xl font-extrabold text-gray-900 mb-2">MoneyHash Pre-Visit report</h1>
+            <p class="text-xl text-indigo-600 font-semibold">Q3 2025 — Deal & Performance Overview</p>
+        </header>
+
+        <!-- Executive Summary Section (REMOVED) -->
+
+        <!-- Deal & Investment Overview -->
+        <section class="mb-10">
+            <!-- Title EDITED: Removed (RZM Stake) -->
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Deal & Investment Overview</h2>
+            <div class="overflow-x-auto">
+                <table class="min-w-full divide-y divide-gray-300 rounded-lg shadow-md">
+                    <thead class="bg-indigo-50">
+                        <tr>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">Metric</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">Value</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-600 uppercase tracking-wider">Details</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200">
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">RZM Ownership / Shares</td>
+                            <!-- FIXED OWNERSHIP PERCENTAGE -->
+                            <td class="px-6 py-4 whitespace-nowrap text-indigo-600">4.2% / 803,614</td>
+                            <td class="px-6 py-4 text-sm text-gray-500">Out of 19,132,813 total outstanding shares.</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">Recent Valuation (FMV)</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-green-600 font-bold">$35.144 million</td>
+                            <td class="px-6 py-4 text-sm text-gray-500">Valuation used for Follow-On round.</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">MOIC / Annualized Return</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-indigo-600">1.41&times; / 21.5%</td>
+                            <td class="px-6 py-4 text-sm text-gray-500">Current performance metrics for RZM's investment.</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="px-6 py-4 whitespace-nowrap font-semibold text-gray-900">Board Membership</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-red-600 font-medium">No Seat</td>
+                            <td class="px-6 py-4 text-sm text-gray-500">Board comprises 1 Preferred Director (COTU) and 2 Common Directors (Co-founders).</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Financial Dashboard & Performance -->
+        <section class="mb-10">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Financial Performance (Q3 2025)</h2>
+
+            <!-- Financial Key Metrics Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <!-- Card 1: Revenue -->
+                <div class="metric-card bg-white p-6 rounded-lg border-b-4 border-indigo-500">
+                    <p class="text-sm font-medium text-gray-500">Q3 Revenue</p>
+                    <p class="text-3xl font-extrabold text-gray-900 mt-1">$255 k</p>
+                    <div class="flex items-center mt-2">
+                        <span class="text-green-600 font-bold flex items-center">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path></svg>
+                            +66.6%
+                        </span>
+                        <span class="ml-2 text-sm text-gray-500">QoQ Growth</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: Volume -->
+                <div class="metric-card bg-white p-6 rounded-lg border-b-4 border-indigo-500">
+                    <p class="text-sm font-medium text-gray-500">Total Processing Volume</p>
+                    <p class="text-3xl font-extrabold text-gray-900 mt-1">$283.1 M</p>
+                    <div class="flex items-center mt-2">
+                        <span class="text-green-600 font-bold flex items-center">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path></svg>
+                            +66.3%
+                        </span>
+                        <span class="ml-2 text-sm text-gray-500">QoQ Growth</span>
+                    </div>
+                </div>
+
+                <!-- Card 3: Customers -->
+                <div class="metric-card bg-white p-6 rounded-lg border-b-4 border-indigo-500">
+                    <p class="text-sm font-medium text-gray-500">Paying Customers</p>
+                    <p class="text-3xl font-extrabold text-gray-900 mt-1">38</p>
+                    <div class="flex items-center mt-2">
+                        <span class="text-green-600 font-bold flex items-center">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path></svg>
+                            +18.75%
+                        </span>
+                        <span class="ml-2 text-sm text-gray-500">QoQ Growth</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Financial Health and ACV Visualization -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Cash & Runway -->
+                <div class="p-6 bg-white rounded-lg shadow-md border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">Financial Health</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center pb-2 border-b">
+                            <span class="text-gray-600">Cash in Bank</span>
+                            <span class="text-2xl font-bold text-indigo-700">$4.5 M</span>
+                        </div>
+                        <div class="flex justify-between items-center pb-2 border-b">
+                            <span class="text-gray-600">Monthly Burn</span>
+                            <span class="text-xl font-bold text-red-600">-$329 k</span>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-600">Runway</span>
+                            <span class="text-2xl font-bold text-indigo-700">13 Months</span>
+                        </div>
+                        <div class="progress-bar w-full">
+                            <!-- Visual representation of runway health (e.g., 13 months is good) -->
+                            <div class="bg-blue-500 h-full rounded-full" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- QoQ Change Visualization & ACV -->
+                <div class="p-6 bg-white rounded-lg shadow-md border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">ACV and Growth Rates</h3>
+                    <div class="space-y-6">
+
+                        <!-- ACV Dip -->
+                        <div class="border p-4 rounded-lg bg-red-50">
+                            <div class="flex justify-between items-center">
+                                <span class="text-lg font-medium text-gray-600">Total ACV</span>
+                                <span class="text-xl font-bold text-red-600">$2.34 M</span>
+                            </div>
+                            <div class="flex items-center mt-1">
+                                <span class="text-red-600 font-bold flex items-center">
+                                    <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                                    -4.1%
+                                </span>
+                                <span class="ml-2 text-sm text-gray-500 italic">QoQ Change (Pricing Pressure?)</span>
+                            </div>
+                        </div>
+
+                        <!-- Growth Comparison (Visual Bars) -->
+                        <div class="space-y-4">
+                            <p class="text-gray-700 font-medium">QoQ Growth Comparison</p>
+                            
+                            <!-- Revenue Bar -->
+                            <div>
+                                <div class="flex justify-between text-sm">
+                                    <span>Revenue</span>
+                                    <span class="text-green-600 font-semibold">66.6%</span>
+                                </div>
+                                <div class="progress-bar w-full bg-gray-200 mt-1">
+                                    <div class="bg-green-500 h-full rounded-full" style="width: 66.6%;"></div>
+                                </div>
+                            </div>
+                            
+                            <!-- Volume Bar -->
+                            <div>
+                                <div class="flex justify-between text-sm">
+                                    <span>Processing Volume</span>
+                                    <span class="text-green-600 font-semibold">66.3%</span>
+                                </div>
+                                <div class="progress-bar w-full bg-gray-200 mt-1">
+                                    <div class="bg-green-500 h-full rounded-full" style="width: 66.3%;"></div>
+                                </div>
+                            </div>
+
+                            <!-- Customers Bar -->
+                            <div>
+                                <div class="flex justify-between text-sm">
+                                    <span>Paying Customers</span>
+                                    <span class="text-green-600 font-semibold">18.75%</span>
+                                </div>
+                                <div class="progress-bar w-full bg-gray-200 mt-1">
+                                    <div class="bg-green-500 h-full rounded-full" style="width: 18.75%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Operational Highlights and Challenges -->
+        <section class="mb-10">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b pb-2">Operational Review (Q3 2025)</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Highlights -->
+                <div class="p-6 bg-green-50 rounded-lg shadow-md border-l-4 border-green-500">
+                    <h3 class="text-xl font-semibold text-green-700 mb-4 flex items-center">
+                        <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        Operational Highlights
+                    </h3>
+                    <ul class="list-none space-y-3 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="text-green-500 font-extrabold mr-2">&bull;</span>
+                            <span class="flex-1">
+                                <strong class="font-medium">System Reliability Restored:</strong> Bugs and downtime dramatically reduced.
+                            </span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 font-extrabold mr-2">&bull;</span>
+                            <span class="flex-1">
+                                <strong class="font-medium">Accelerated Onboarding:</strong> Faster client integration is boosting revenue.
+                            </span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 font-extrabold mr-2">&bull;</span>
+                            <span class="flex-1">
+                                <strong class="font-medium">Strong KSA Presence:</strong> KSA is the largest market; strong pipeline from Money20/20.
+                            </span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 font-extrabold mr-2">&bull;</span>
+                            <span class="flex-1">
+                                <strong class="font-medium">Senior Operations Hire:</strong> Ahmed Hany (Ex-AWS/TikTok) joined.
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Challenges -->
+                <div class="p-6 bg-red-50 rounded-lg shadow-md border-l-4 border-red-500">
+                    <h3 class="text-xl font-semibold text-red-700 mb-4 flex items-center">
+                        <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.398 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                        Challenges & Monitoring Points
+                    </h3>
+                    <ul class="list-none space-y-3 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="text-red-500 font-extrabold mr-2">&bull;</span>
+                            <span class="flex-1">
+                                <strong class="font-medium">Slow GTM Pace:</strong> Sales slowed for reliability; must accelerate in Q4/Q1.
+                            </span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 font-extrabold mr-2">&bull;</span>
+                            <span class="flex-1">
+                                <strong class="font-medium">Hiring Difficulties:</strong> Challenges in hiring senior tech talent in Egypt.
+                            </span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 font-extrabold mr-2">&bull;</span>
+                            <span class="flex-1">
+                                <strong class="font-medium">ACV Pressure:</strong> Total ACV dipped -4.1%, requires monitoring.
+                            </span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-500 font-extrabold mr-2">&bull;</span>
+                            <span class="flex-1">
+                                <strong class="font-medium">Modest Runway:</strong> 13 months remaining; burn rate ($329k/mo) needs management.
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Future Outlook (Point-based and short) -->
+        <section class="mb-6 p-6 bg-blue-50 rounded-lg border-l-4 border-blue-600">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Summary & Outlook</h2>
+            <ul class="summary-list text-gray-700 leading-relaxed">
+                <li>Successfully executed turnaround quarter with rapid growth in Revenue & Volume.</li>
+                <li>Product is stabilized; focus shifting to market expansion (UAE, Africa) and differentiation (AI).</li>
+                <li>RZM stake has appreciated (1.41&times; MOIC) and shows solid potential.</li>
+                <li>Primary risks: GTM acceleration execution and hiring success to manage 13-month runway.</li>
+            </ul>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mt-8 pt-4 border-t text-sm text-gray-500 text-center">
+            <p>Report generated based on MoneyHash Q3 2025 Investor Update data.</p>
+        </footer>
+
+    </div>
+</body>
+</html>
